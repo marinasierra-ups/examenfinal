@@ -67,7 +67,7 @@ header{
 }
 
 #iconos img{
-	width: 80px;
+	width: 100px;
 	margin-bottom: 15px;
 }
 
@@ -109,6 +109,14 @@ header{
 	border: none;
 }
 
+#cta .btn:hover{
+	background-color: var(--color-hover);
+	color: var(--color-blanco);
+	border-radius: 50px;
+	padding: 10px 25px;
+	font-weight: 600;
+	border: none;
+}
 #marcas{
 	text-align: center;
 }
